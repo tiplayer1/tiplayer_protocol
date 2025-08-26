@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "TipLayer",
+  "version": "0.0.1",
+  "description": "Universal crypto tipping extension",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
